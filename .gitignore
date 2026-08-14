@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Environment Secrets
+.env
+
+# Cryptographic Keys & Certificates (Never commit private keys!)
+keys/*.pem
+keys/*.key
+keys/*.csr
